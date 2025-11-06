@@ -1,0 +1,15 @@
+python-dotenv
+psycopg[binary]
+openai
+langchain
+langchain-core
+langchain-text-splitters
+langchain-community
+langchain-openai
+langchain-postgres
+pgvector
+SQLAlchemy
+numpy
+asyncpg
+langgraph
+typesense
